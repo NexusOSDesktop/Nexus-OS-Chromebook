@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "NEXUS OS",
+  "short_name": "NEXUS",
+  "description": "A clean, customizable NEXUS workspace for your devices.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#081321",
+  "theme_color": "#1768b4",
+  "icons": [
+    {"src": "assets/nexus-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "assets/nexus-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
